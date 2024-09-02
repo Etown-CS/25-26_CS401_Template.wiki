@@ -39,13 +39,13 @@
 **Clarifications Needed**: List any questions your team had during the meeting to clarify the client's needs and expectations.
 
 
-## Additional Notes:
+## 6. Additional Notes:
 * Record any other important details that don’t fit into the above categories.
 * Mention any documents or resources shared during the meeting (e.g., requirement documents, design mockups).
 
-## Summary of Key Takeaways:
+## 7. Summary of Key Takeaways:
 **Main Objectives**: Summarize the main objectives agreed upon during the meeting.
 **Action Items**: List all action items, including who is responsible for each task and the due date.
 
-## Meeting Adjourned
+## 8. Meeting Adjourned
 **Time**:
